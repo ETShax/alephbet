@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Aleph-Bet Trainer</title>
+    <meta name="viewport" content="width=400, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="alephbet.css">
+</head>
+<body>
+    <div class="main-card">
+        <div id="pair">ab</div>
+        <div id="help">Choose the characters you want to use<br/> Press any key, click, or move the slider for a new word</div>
+        <div class="controls-row">
+            <div id="controls">
+                <label for="word-length">Word length: <span id="word-length-value">2</span></label>
+                <input type="range" id="word-length" min="1" max="10" value="2">
+            </div>
+            <button id="toggle-all-btn" type="button">Select all</button>
+        </div>
+        <div id="letter-buttons" dir="ltr"></div>
+    </div>
+    <script src="alephbet.js"></script>
+</body>
+</html>
+
